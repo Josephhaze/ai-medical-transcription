@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+python_env/
+myenv/
+**/myenv/
+__pycache__/
+*.pyc
+temp_uploads/
+.DS_Store
+nltk_data/
+data/
+output/
+**/Summaries/
+**/*transcript*.txt
